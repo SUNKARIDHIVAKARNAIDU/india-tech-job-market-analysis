@@ -1,0 +1,50 @@
+EDA
+
+Interpret your findings
+
+Insights:
+- Data Engineer is the most frequently listed role (847).
+- Business Analyst is close behind (829).
+- Data Analyst has 404 listings in this dataset.
+- Data-related roles dominate the top positions.
+Career takeaway: Don't apply only for Data Analyst titles. Business Analyst, Reporting Analyst, Junior Data Engineer and MIS-related roles may also be worth exploring, depending on their requirements.
+
+
+
+Insights:
+- Mumbai has the highest listing count (3,276).
+- Bangalore and Chennai are also major job markets.
+- Remote listings account for 2,010 records.
+- Hyderabad isn't in the top 10, with 539 matching records.
+Remember: these are counts in this dataset, not a complete ranking of India's real-world job market.
+
+
+
+Insights:
+- Mumbai has the highest number of fresher-friendly listings (614).
+- Noida comes second (545).
+- Remote has 395 fresher-friendly listings.
+- Hyderabad doesn't appear in the top 10.
+One important distinction: these are absolute counts, not the percentage of jobs suitable for freshers in each city.
+
+
+
+SQL
+
+Your strongest business insights
+1. Hyderabad's fresher-friendly listing share is 7.05%, compared with 18.03% across India.
+2. Hyderabad has a higher average disclosed salary midpoint: 19.82 LPA vs 15.33 LPA.
+3. Only 146 of Hyderabad's 539 listings disclose salary (27.09%).
+4. Data Engineer is Hyderabad's most frequently listed role, with 47 listings.
+5. Python and SQL are important skills in the Hyderabad sample.
+Important: These are findings from the selected dataset, scraped on 10 June 2025, not a live December 2026 job-market snapshot
+
+
+excel 
+
+Key findings
+- Python is the most frequently mentioned skill: 4,264 listings.
+- Data Analysis appears in 3,776 listings.
+- Machine Learning appears in 3,520 listings.
+- SQL appears in 2,940 listings.
+- Python and SQL are important skills to highlight in your learning and portfolio.
